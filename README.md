@@ -114,8 +114,8 @@ Apoyos de la sede es un widget de texto estático (no usa IA). Contiene los serv
 
 
 ## Capturas
-<!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
-<!-- LLENAR -->
+<img width="1125" height="962" alt="image" src="https://github.com/user-attachments/assets/a2ee2811-35cc-4686-86cc-b93cb690ad59" />
+
 
 ## Siguiente paso
 Que Bienestar Universitario de la sede reciba alertas *anónimas y agregadas por cohorte* (por ejemplo, "35 % de primer semestre de Tecnología en Desarrollo de Software con riesgo económico 🔴"). Así podrá programar monitorías y apoyos antes de los primeros parciales, sin exponer datos de ningún estudiante.
