@@ -115,6 +115,15 @@ Apoyos de la sede es un widget de texto estático (no usa IA). Contiene los serv
 
 ## Capturas
 <img width="1125" height="962" alt="image" src="https://github.com/user-attachments/assets/a2ee2811-35cc-4686-86cc-b93cb690ad59" />
+<img width="1058" height="718" alt="image" src="https://github.com/user-attachments/assets/edf4c970-74ea-4396-84cd-ca9124dee64d" />
+<img width="1082" height="872" alt="image" src="https://github.com/user-attachments/assets/9abbbda0-2134-4bcf-bed6-f6189f905a07" />
+<img width="1073" height="730" alt="image" src="https://github.com/user-attachments/assets/52df56eb-7f3a-4b2d-9177-fdb3d73a91c7" />
+<img width="1062" height="722" alt="image" src="https://github.com/user-attachments/assets/e4c8cfed-90b3-4891-aee2-4dd4f1bf3dcd" />
+<img width="1048" height="823" alt="image" src="https://github.com/user-attachments/assets/5f9f2393-57f1-409a-894e-a76ec9fa9de1" />
+
+
+
+
 
 
 ## Siguiente paso
